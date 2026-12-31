@@ -1,0 +1,158 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-003",
+  "goal": {
+    "type": "track",
+    "id": "backend_development",
+    "name": "Backend Development"
+  },
+  "track_id": "backend_development",
+  "track": "Backend Development",
+  "assessment_mode": "cv_and_github",
+  "readiness": "not_ready",
+  "readiness_label": "Not Ready",
+  "warnings": [],
+  "steps": [
+    {
+      "order": 1,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "apis",
+      "name": "Application Programming Interfaces (APIs)",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 47.8% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-apis"
+      ],
+      "completed": false
+    },
+    {
+      "order": 2,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "python",
+      "name": "Python",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 35.1% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "kaggle-python",
+        "roadmap_sh-python"
+      ],
+      "completed": false
+    },
+    {
+      "order": 3,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "agile",
+      "name": "Agile",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 34.0% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 4,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "javascript",
+      "name": "JavaScript",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 22.3% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-javascript"
+      ],
+      "completed": false
+    },
+    {
+      "order": 5,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "cloud_computing",
+      "name": "Cloud Computing",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 21.2% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 6,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "aws",
+      "name": "Amazon Web Services (AWS)",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 35.7% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-aws"
+      ],
+      "completed": false
+    },
+    {
+      "order": 7,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "microservices",
+      "name": "Microservices",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 24.7% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 8,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "ci_cd",
+      "name": "Continuous Integration & Continuous Delivery (CI/CD)",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 24.0% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 9,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "azure",
+      "name": "Azure",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 21.2% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 10,
+      "phase": 3,
+      "phase_name": "Advanced",
+      "kind": "track_requirement",
+      "skill_id": "kubernetes",
+      "name": "Kubernetes",
+      "level": "advanced",
+      "status": "missing",
+      "reason": "Appears in 19.0% of Backend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-kubernetes"
+      ],
+      "completed": false
+    }
+  ]
+}

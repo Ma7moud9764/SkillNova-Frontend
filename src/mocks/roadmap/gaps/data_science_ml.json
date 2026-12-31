@@ -1,0 +1,132 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-001",
+  "track_id": "data_science_ml",
+  "track": "Data Science & Machine Learning",
+  "assessment_mode": "cv_and_github",
+  "sources_checked": [
+    "cv",
+    "github"
+  ],
+  "matching_score": 23.6,
+  "readiness": "not_ready",
+  "readiness_label": "Not Ready",
+  "status_definitions": {
+    "missing": "CV and/or GitHub data was available and no evidence of this skill was found in it.",
+    "weak": "Some evidence exists but its confidence is below 0.6.",
+    "insufficient_evidence": "There is no CV/GitHub skill data to judge this skill at all. It is NOT treated as missing."
+  },
+  "total_gaps": 26,
+  "gaps": [
+    {
+      "skill_id": "artificial_intelligence",
+      "name": "Artificial Intelligence",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 55.6,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 55.6,
+      "priority": 1
+    },
+    {
+      "skill_id": "data_science",
+      "name": "Data Science",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 52.5,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 52.5,
+      "priority": 2
+    },
+    {
+      "skill_id": "statistics",
+      "name": "Statistics",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 49.4,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 49.4,
+      "priority": 3
+    },
+    {
+      "skill_id": "algorithms",
+      "name": "Algorithms",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 46.1,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 46.1,
+      "priority": 4
+    },
+    {
+      "skill_id": "data_analysis",
+      "name": "Data Analysis",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 32.8,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 32.8,
+      "priority": 5
+    },
+    {
+      "skill_id": "deep_learning",
+      "name": "Deep Learning",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 29.4,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 29.4,
+      "priority": 6
+    },
+    {
+      "skill_id": "nlp",
+      "name": "Natural Language Processing (NLP)",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 26.7,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 26.7,
+      "priority": 7
+    },
+    {
+      "skill_id": "pytorch",
+      "name": "PyTorch",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 26.7,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 26.7,
+      "priority": 8
+    },
+    {
+      "skill_id": "r",
+      "name": "R (Programming Language)",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 26.7,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 26.7,
+      "priority": 9
+    },
+    {
+      "skill_id": "tensorflow",
+      "name": "TensorFlow",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 23.9,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 23.9,
+      "priority": 10
+    }
+  ]
+}

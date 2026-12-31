@@ -1,0 +1,175 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-001",
+  "generated_at": "2026-11-01T19:25:33+00:00",
+  "inputs": {
+    "cv": {
+      "provided": true,
+      "skills_found": 6
+    },
+    "github": {
+      "provided": true,
+      "skills_found": 5
+    }
+  },
+  "assessment_mode": "cv_and_github",
+  "evidence_summary": {
+    "cv_only": 3,
+    "github_only": 2,
+    "cv_and_github": 3
+  },
+  "warnings": [],
+  "skills": [
+    {
+      "skill_id": "python",
+      "name": "Python",
+      "category": "programming_language",
+      "level": "intermediate",
+      "source": "cv_and_github",
+      "confidence": 0.95,
+      "evidence_class": "cv_and_github",
+      "evidence_weight": 1.0,
+      "evidence_sources": ["cv", "github"],
+      "evidence": "Used in 3 course projects; 6 repositories use Python",
+      "evidence_details": [
+        {
+          "source": "cv",
+          "confidence": 0.95,
+          "detail": "Used in 3 course projects"
+        },
+        {
+          "source": "github",
+          "confidence": 0.9,
+          "detail": "6 repositories use Python"
+        }
+      ]
+    },
+    {
+      "skill_id": "sql",
+      "name": "SQL (Structured Query Language)",
+      "category": "database",
+      "level": "intermediate",
+      "source": "cv",
+      "confidence": 0.9,
+      "evidence_class": "cv_only",
+      "evidence_weight": 0.6,
+      "evidence_sources": ["cv"],
+      "evidence": "Database course + project",
+      "evidence_details": [
+        {
+          "source": "cv",
+          "confidence": 0.9,
+          "detail": "Database course + project"
+        }
+      ]
+    },
+    {
+      "skill_id": "pandas",
+      "name": "Pandas",
+      "category": "data_ml",
+      "level": "beginner",
+      "source": "cv_and_github",
+      "confidence": 0.85,
+      "evidence_class": "cv_and_github",
+      "evidence_weight": 1.0,
+      "evidence_sources": ["cv", "github"],
+      "evidence": "Data cleaning project; 2 notebooks use pandas",
+      "evidence_details": [
+        {
+          "source": "cv",
+          "confidence": 0.85,
+          "detail": "Data cleaning project"
+        },
+        {
+          "source": "github",
+          "confidence": 0.8,
+          "detail": "2 notebooks use pandas"
+        }
+      ]
+    },
+    {
+      "skill_id": "numpy",
+      "name": "NumPy (Numerical Python)",
+      "category": "data_ml",
+      "level": "beginner",
+      "source": "cv",
+      "confidence": 0.7,
+      "evidence_class": "cv_only",
+      "evidence_weight": 0.6,
+      "evidence_sources": ["cv"],
+      "evidence": "Mentioned in project description",
+      "evidence_details": [
+        {
+          "source": "cv",
+          "confidence": 0.7,
+          "detail": "Mentioned in project description"
+        }
+      ]
+    },
+    {
+      "skill_id": "git",
+      "name": "Git",
+      "category": "tools_platforms",
+      "level": "beginner",
+      "source": "github",
+      "confidence": 0.8,
+      "evidence_class": "github_only",
+      "evidence_weight": 0.75,
+      "evidence_sources": ["github"],
+      "evidence": "12 repositories",
+      "evidence_details": [
+        { "source": "github", "confidence": 0.8, "detail": "12 repositories" }
+      ]
+    },
+    {
+      "skill_id": "machine_learning",
+      "name": "Machine Learning",
+      "category": "data_ml",
+      "level": "beginner",
+      "source": "cv_and_github",
+      "confidence": 0.7,
+      "evidence_class": "cv_and_github",
+      "evidence_weight": 1.0,
+      "evidence_sources": ["cv", "github"],
+      "evidence": "One course project; 1 notebook",
+      "evidence_details": [
+        { "source": "cv", "confidence": 0.7, "detail": "One course project" },
+        { "source": "github", "confidence": 0.55, "detail": "1 notebook" }
+      ]
+    },
+    {
+      "skill_id": "scikit_learn",
+      "name": "scikit-learn (Machine Learning Library)",
+      "category": "data_ml",
+      "level": "beginner",
+      "source": "github",
+      "confidence": 0.6,
+      "evidence_class": "github_only",
+      "evidence_weight": 0.75,
+      "evidence_sources": ["github"],
+      "evidence": "2 notebooks",
+      "evidence_details": [
+        { "source": "github", "confidence": 0.6, "detail": "2 notebooks" }
+      ]
+    },
+    {
+      "skill_id": "data_visualization",
+      "name": "Data Visualization",
+      "category": "data_ml",
+      "level": "beginner",
+      "source": "cv",
+      "confidence": 0.4,
+      "evidence_class": "cv_only",
+      "evidence_weight": 0.6,
+      "evidence_sources": ["cv"],
+      "evidence": "Listed in skills section",
+      "evidence_details": [
+        {
+          "source": "cv",
+          "confidence": 0.4,
+          "detail": "Listed in skills section"
+        }
+      ]
+    }
+  ]
+}

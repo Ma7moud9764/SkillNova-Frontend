@@ -1,0 +1,132 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-002",
+  "track_id": "frontend_development",
+  "track": "Frontend Development",
+  "assessment_mode": "cv_and_github",
+  "sources_checked": [
+    "cv",
+    "github"
+  ],
+  "matching_score": 23.5,
+  "readiness": "not_ready",
+  "readiness_label": "Not Ready",
+  "status_definitions": {
+    "missing": "CV and/or GitHub data was available and no evidence of this skill was found in it.",
+    "weak": "Some evidence exists but its confidence is below 0.6.",
+    "insufficient_evidence": "There is no CV/GitHub skill data to judge this skill at all. It is NOT treated as missing."
+  },
+  "total_gaps": 23,
+  "gaps": [
+    {
+      "skill_id": "ui_ux_design",
+      "name": "User Interface & User Experience Design (UI/UX)",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 52.0,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 52.0,
+      "priority": 1
+    },
+    {
+      "skill_id": "web_development",
+      "name": "Web Development",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 41.4,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 41.4,
+      "priority": 2
+    },
+    {
+      "skill_id": "angular",
+      "name": "Angular",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 37.4,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 37.4,
+      "priority": 3
+    },
+    {
+      "skill_id": "apis",
+      "name": "Application Programming Interfaces (APIs)",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 37.4,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 37.4,
+      "priority": 4
+    },
+    {
+      "skill_id": "react",
+      "name": "React",
+      "status": "weak",
+      "tier": "core",
+      "market_demand_pct": 58.1,
+      "student_confidence": 0.5,
+      "evidence_class": "cv_only",
+      "priority_score": 29.1,
+      "priority": 5
+    },
+    {
+      "skill_id": "agile",
+      "name": "Agile",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 27.8,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 27.8,
+      "priority": 6
+    },
+    {
+      "skill_id": "rest_api",
+      "name": "REST API (Representational State Transfer)",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 21.2,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 21.2,
+      "priority": 7
+    },
+    {
+      "skill_id": "ci_cd",
+      "name": "Continuous Integration & Continuous Delivery (CI/CD)",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 18.7,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 18.7,
+      "priority": 8
+    },
+    {
+      "skill_id": "java",
+      "name": "Java",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 18.7,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 18.7,
+      "priority": 9
+    },
+    {
+      "skill_id": "aws",
+      "name": "Amazon Web Services (AWS)",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 18.2,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 18.2,
+      "priority": 10
+    }
+  ]
+}

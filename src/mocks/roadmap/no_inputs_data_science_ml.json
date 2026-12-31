@@ -1,0 +1,170 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-006",
+  "goal": {
+    "type": "track",
+    "id": "data_science_ml",
+    "name": "Data Science & Machine Learning"
+  },
+  "track_id": "data_science_ml",
+  "track": "Data Science & Machine Learning",
+  "assessment_mode": "none",
+  "readiness": "not_assessed",
+  "readiness_label": "Not Assessed",
+  "warnings": [
+    {
+      "code": "NO_CV_OR_GITHUB",
+      "level": "info",
+      "message": "No CV or GitHub data was provided. Your learning path is based on your selected goal only; add a CV or GitHub link to personalize it."
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "python",
+      "name": "Python",
+      "level": "beginner",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 80.8% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [
+        "kaggle-python",
+        "roadmap_sh-python"
+      ],
+      "completed": false
+    },
+    {
+      "order": 2,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "algorithms",
+      "name": "Algorithms",
+      "level": "beginner",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 46.1% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 3,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "sql",
+      "name": "SQL (Structured Query Language)",
+      "level": "beginner",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 39.7% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [
+        "kaggle-sql"
+      ],
+      "completed": false
+    },
+    {
+      "order": 4,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "data_analysis",
+      "name": "Data Analysis",
+      "level": "beginner",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 32.8% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [
+        "roadmap_sh-data_analysis"
+      ],
+      "completed": false
+    },
+    {
+      "order": 5,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "machine_learning",
+      "name": "Machine Learning",
+      "level": "intermediate",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 85.3% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [
+        "kaggle-machine_learning"
+      ],
+      "completed": false
+    },
+    {
+      "order": 6,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "artificial_intelligence",
+      "name": "Artificial Intelligence",
+      "level": "intermediate",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 55.6% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [
+        "roadmap_sh-artificial_intelligence"
+      ],
+      "completed": false
+    },
+    {
+      "order": 7,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "data_science",
+      "name": "Data Science",
+      "level": "intermediate",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 52.5% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [
+        "roadmap_sh-data_science"
+      ],
+      "completed": false
+    },
+    {
+      "order": 8,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "statistics",
+      "name": "Statistics",
+      "level": "intermediate",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 49.4% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 9,
+      "phase": 3,
+      "phase_name": "Advanced",
+      "kind": "track_requirement",
+      "skill_id": "deep_learning",
+      "name": "Deep Learning",
+      "level": "advanced",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 29.4% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [
+        "kaggle-deep_learning"
+      ],
+      "completed": false
+    },
+    {
+      "order": 10,
+      "phase": 3,
+      "phase_name": "Advanced",
+      "kind": "track_requirement",
+      "skill_id": "nlp",
+      "name": "Natural Language Processing (NLP)",
+      "level": "advanced",
+      "status": "insufficient_evidence",
+      "reason": "Appears in 26.7% of Data Science & Machine Learning job postings; your level was not assessed because no CV or GitHub data was provided.",
+      "resource_ids": [
+        "huggingface-nlp"
+      ],
+      "completed": false
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-005",
+  "goal": {
+    "type": "track",
+    "id": "cybersecurity",
+    "name": "Cybersecurity"
+  },
+  "track_id": "cybersecurity",
+  "track": "Cybersecurity",
+  "assessment_mode": "github_only",
+  "readiness": "not_ready",
+  "readiness_label": "Not Ready",
+  "warnings": [],
+  "steps": [
+    {
+      "order": 1,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "cybersecurity",
+      "name": "Cybersecurity",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 80.0% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [
+        "roadmap_sh-cybersecurity"
+      ],
+      "completed": false
+    },
+    {
+      "order": 2,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "cloud_computing",
+      "name": "Cloud Computing",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 15.4% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 3,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "vulnerability_management",
+      "name": "Vulnerability Management",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 51.4% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 4,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "incident_response",
+      "name": "Incident Response",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 25.9% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 5,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "aws",
+      "name": "Amazon Web Services (AWS)",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 23.5% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [
+        "roadmap_sh-aws"
+      ],
+      "completed": false
+    },
+    {
+      "order": 6,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "firewalls",
+      "name": "Firewalls",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 23.3% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 7,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "azure",
+      "name": "Azure",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 22.9% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 8,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "siem",
+      "name": "Security Information and Event Management (SIEM)",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 20.9% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 9,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "nist",
+      "name": "NIST Frameworks (National Institute of Standards and Technology)",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 19.8% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 10,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "network_security",
+      "name": "Network Security",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 17.8% of Cybersecurity job postings; not found in your GitHub.",
+      "resource_ids": [],
+      "completed": false
+    }
+  ]
+}

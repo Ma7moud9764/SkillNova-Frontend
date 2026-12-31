@@ -1,0 +1,131 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-005",
+  "track_id": "cybersecurity",
+  "track": "Cybersecurity",
+  "assessment_mode": "github_only",
+  "sources_checked": [
+    "github"
+  ],
+  "matching_score": 10.3,
+  "readiness": "not_ready",
+  "readiness_label": "Not Ready",
+  "status_definitions": {
+    "missing": "CV and/or GitHub data was available and no evidence of this skill was found in it.",
+    "weak": "Some evidence exists but its confidence is below 0.6.",
+    "insufficient_evidence": "There is no CV/GitHub skill data to judge this skill at all. It is NOT treated as missing."
+  },
+  "total_gaps": 19,
+  "gaps": [
+    {
+      "skill_id": "cybersecurity",
+      "name": "Cybersecurity",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 80.0,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 80.0,
+      "priority": 1
+    },
+    {
+      "skill_id": "vulnerability_management",
+      "name": "Vulnerability Management",
+      "status": "missing",
+      "tier": "core",
+      "market_demand_pct": 51.4,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 51.4,
+      "priority": 2
+    },
+    {
+      "skill_id": "incident_response",
+      "name": "Incident Response",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 25.9,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 25.9,
+      "priority": 3
+    },
+    {
+      "skill_id": "aws",
+      "name": "Amazon Web Services (AWS)",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 23.5,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 23.5,
+      "priority": 4
+    },
+    {
+      "skill_id": "firewalls",
+      "name": "Firewalls",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 23.3,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 23.3,
+      "priority": 5
+    },
+    {
+      "skill_id": "azure",
+      "name": "Azure",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 22.9,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 22.9,
+      "priority": 6
+    },
+    {
+      "skill_id": "siem",
+      "name": "Security Information and Event Management (SIEM)",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 20.9,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 20.9,
+      "priority": 7
+    },
+    {
+      "skill_id": "nist",
+      "name": "NIST Frameworks (National Institute of Standards and Technology)",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 19.8,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 19.8,
+      "priority": 8
+    },
+    {
+      "skill_id": "network_security",
+      "name": "Network Security",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 17.8,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 17.8,
+      "priority": 9
+    },
+    {
+      "skill_id": "cloud_computing",
+      "name": "Cloud Computing",
+      "status": "missing",
+      "tier": "important",
+      "market_demand_pct": 15.4,
+      "student_confidence": null,
+      "evidence_class": null,
+      "priority_score": 15.4,
+      "priority": 10
+    }
+  ]
+}

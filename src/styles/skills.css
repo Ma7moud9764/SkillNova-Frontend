@@ -1,0 +1,360 @@
+/* Skill Profile page + SkillBox. Uses the tokens from index.css. */
+
+.skills-stack {
+  display: grid;
+  gap: 26px;
+  max-width: 1120px;
+}
+
+.profile-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px 40px;
+  margin: 0;
+}
+
+.skills-stack .profile-info dt {
+  font-size: 20px;
+  font-weight: 650;
+  color: var(--navy-soft);
+}
+
+.skills-stack .profile-info dd {
+  margin: 8px 0 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+/* Bigger title for the overview card. */
+.skills-stack .card-title {
+  font-size: 28px;
+  margin-bottom: 26px;
+}
+
+.warn-list {
+  display: grid;
+  gap: 12px;
+}
+
+.note-box.is-warning {
+  background: var(--yellow-soft);
+}
+
+/* ---------- Stats ---------- */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 18px;
+  border: 2px solid var(--navy);
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: 4px 4px 0 rgba(var(--ink-rgb), 0.1);
+}
+
+.stat small {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy-soft);
+}
+
+.stat strong {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.stat--main {
+  background: var(--navy-solid);
+  color: #fff;
+}
+
+.stat--main small {
+  color: #b9c4d6;
+}
+
+/* ---------- Category filters ---------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 2px solid var(--navy);
+  border-radius: 999px;
+  background: var(--paper);
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.filter:hover {
+  background: var(--teal-wash);
+}
+
+.filter span {
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: var(--gray-soft);
+  font-size: 13px;
+}
+
+.filter.is-active {
+  border-color: var(--teal);
+  background: var(--teal-strong);
+  color: #fff;
+}
+
+.filter.is-active span {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* ---------- SkillBox ---------- */
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  align-content: start;
+}
+
+.skill-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px 18px;
+  border: 2px solid var(--navy);
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: 4px 4px 0 rgba(var(--ink-rgb), 0.1);
+}
+
+.skill-box.is-weak {
+  border-color: var(--gray);
+}
+
+.skill-box__top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.skill-box__name {
+  margin: 0;
+  min-width: 0;
+  font-size: 17px;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.skill-box__meta {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--navy-soft);
+}
+
+.skill-box__source {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.skill-box__conf {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-box__conf strong {
+  min-width: 42px;
+  text-align: right;
+  font-size: 14px;
+}
+
+.skill-box__bar {
+  flex: 1;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--gray-soft);
+  overflow: hidden;
+}
+
+.skill-box__bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--teal);
+}
+
+.skill-box.is-weak .skill-box__bar span {
+  background: var(--yellow);
+}
+
+.skill-box__evidence {
+  margin: 0;
+  font-size: 14px;
+  color: var(--navy-soft);
+  line-height: 1.4;
+}
+
+.skill-box__details {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--navy-soft);
+}
+
+.skill-box__details li {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.skill-box__details strong {
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.skill-box__details span {
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.skill-box__details em {
+  font-style: normal;
+  line-height: 1.35;
+}
+
+/* Clear Results: solid red button, same height as the Target Career chip. */
+.btn-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 32px;
+  border: 2px solid var(--red);
+  border-radius: 12px;
+  background: var(--red);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-clear:hover {
+  background: #d23a3f;
+  border-color: #d23a3f;
+}
+
+/* ---------- Confirmation window (Clear Results) ---------- */
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(11, 42, 87, 0.45);
+}
+
+.dialog {
+  width: min(100%, 480px);
+  padding: 30px;
+  border: 2px solid var(--navy);
+  border-radius: 16px;
+  background: var(--paper);
+  box-shadow: var(--shadow-card);
+}
+
+.dialog__title {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.dialog__message {
+  margin-top: 12px;
+  font-size: 17px;
+  color: var(--navy-soft);
+}
+
+.dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.dialog__danger {
+  min-height: 38px;
+  padding: 0 22px;
+  border: 2px solid #c93a3f;
+  border-radius: 10px;
+  background: #c93a3f;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.dialog__danger:hover {
+  background: #a92e33;
+  border-color: #a92e33;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .stat-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .skill-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+}

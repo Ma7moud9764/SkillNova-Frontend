@@ -1,0 +1,370 @@
+{
+  "schema_version": "v1.2",
+  "providers": {
+    "roadmap_sh": {
+      "in_platform_enum": false,
+      "kind": "reference_only",
+      "note": "Roadmap reference, not one of the 18 platform ids."
+    },
+    "kaggle": {
+      "in_platform_enum": true
+    },
+    "huggingface": {
+      "in_platform_enum": true
+    }
+  },
+  "resources": [
+    {
+      "resource_id": "kaggle-python",
+      "skill_id": "python",
+      "skill_name": "Python",
+      "title": "Python (Kaggle Learn)",
+      "url": "https://www.kaggle.com/learn/python",
+      "provider": "kaggle",
+      "type": "course",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-python",
+      "skill_id": "python",
+      "skill_name": "Python",
+      "title": "Python roadmap",
+      "url": "https://roadmap.sh/python",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "kaggle-pandas",
+      "skill_id": "pandas",
+      "skill_name": "Pandas",
+      "title": "Pandas (Kaggle Learn)",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "provider": "kaggle",
+      "type": "course",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "kaggle-sql",
+      "skill_id": "sql",
+      "skill_name": "SQL (Structured Query Language)",
+      "title": "Intro to SQL (Kaggle Learn)",
+      "url": "https://www.kaggle.com/learn/intro-to-sql",
+      "provider": "kaggle",
+      "type": "course",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "kaggle-machine_learning",
+      "skill_id": "machine_learning",
+      "skill_name": "Machine Learning",
+      "title": "Intro to Machine Learning (Kaggle Learn)",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "provider": "kaggle",
+      "type": "course",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "kaggle-deep_learning",
+      "skill_id": "deep_learning",
+      "skill_name": "Deep Learning",
+      "title": "Intro to Deep Learning (Kaggle Learn)",
+      "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
+      "provider": "kaggle",
+      "type": "course",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "huggingface-nlp",
+      "skill_id": "nlp",
+      "skill_name": "Natural Language Processing (NLP)",
+      "title": "Hugging Face NLP Course",
+      "url": "https://huggingface.co/learn/nlp-course",
+      "provider": "huggingface",
+      "type": "course",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "kaggle-computer_vision",
+      "skill_id": "computer_vision",
+      "skill_name": "Computer Vision",
+      "title": "Computer Vision (Kaggle Learn)",
+      "url": "https://www.kaggle.com/learn/computer-vision",
+      "provider": "kaggle",
+      "type": "course",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "kaggle-data_visualization",
+      "skill_id": "data_visualization",
+      "skill_name": "Data Visualization",
+      "title": "Data Visualization (Kaggle Learn)",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "provider": "kaggle",
+      "type": "course",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-data_analysis",
+      "skill_id": "data_analysis",
+      "skill_name": "Data Analysis",
+      "title": "Data Analyst roadmap",
+      "url": "https://roadmap.sh/data-analyst",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-data_science",
+      "skill_id": "data_science",
+      "skill_name": "Data Science",
+      "title": "AI and Data Scientist roadmap",
+      "url": "https://roadmap.sh/ai-data-scientist",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-artificial_intelligence",
+      "skill_id": "artificial_intelligence",
+      "skill_name": "Artificial Intelligence",
+      "title": "AI and Data Scientist roadmap",
+      "url": "https://roadmap.sh/ai-data-scientist",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-javascript",
+      "skill_id": "javascript",
+      "skill_name": "JavaScript",
+      "title": "JavaScript roadmap",
+      "url": "https://roadmap.sh/javascript",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-typescript",
+      "skill_id": "typescript",
+      "skill_name": "TypeScript",
+      "title": "TypeScript roadmap",
+      "url": "https://roadmap.sh/typescript",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-react",
+      "skill_id": "react",
+      "skill_name": "React",
+      "title": "React roadmap",
+      "url": "https://roadmap.sh/react",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-angular",
+      "skill_id": "angular",
+      "skill_name": "Angular",
+      "title": "Angular roadmap",
+      "url": "https://roadmap.sh/angular",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-html",
+      "skill_id": "html",
+      "skill_name": "HTML (HyperText Markup Language)",
+      "title": "Frontend roadmap",
+      "url": "https://roadmap.sh/frontend",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-css",
+      "skill_id": "css",
+      "skill_name": "CSS (Cascading Style Sheets)",
+      "title": "Frontend roadmap",
+      "url": "https://roadmap.sh/frontend",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-git",
+      "skill_id": "git",
+      "skill_name": "Git",
+      "title": "Git & GitHub roadmap",
+      "url": "https://roadmap.sh/git-github",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-docker",
+      "skill_id": "docker",
+      "skill_name": "Docker",
+      "title": "Docker roadmap",
+      "url": "https://roadmap.sh/docker",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-kubernetes",
+      "skill_id": "kubernetes",
+      "skill_name": "Kubernetes",
+      "title": "Kubernetes roadmap",
+      "url": "https://roadmap.sh/kubernetes",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-linux",
+      "skill_id": "linux",
+      "skill_name": "Linux",
+      "title": "Linux roadmap",
+      "url": "https://roadmap.sh/linux",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-aws",
+      "skill_id": "aws",
+      "skill_name": "Amazon Web Services (AWS)",
+      "title": "AWS roadmap",
+      "url": "https://roadmap.sh/aws",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-terraform",
+      "skill_id": "terraform",
+      "skill_name": "Terraform",
+      "title": "Terraform roadmap",
+      "url": "https://roadmap.sh/terraform",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-devops",
+      "skill_id": "devops",
+      "skill_name": "DevOps (Development & Operations)",
+      "title": "DevOps roadmap",
+      "url": "https://roadmap.sh/devops",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-java",
+      "skill_id": "java",
+      "skill_name": "Java",
+      "title": "Java roadmap",
+      "url": "https://roadmap.sh/java",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-spring_boot",
+      "skill_id": "spring_boot",
+      "skill_name": "Spring Boot",
+      "title": "Spring Boot roadmap",
+      "url": "https://roadmap.sh/spring-boot",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-apis",
+      "skill_id": "apis",
+      "skill_name": "Application Programming Interfaces (APIs)",
+      "title": "API Design roadmap",
+      "url": "https://roadmap.sh/api-design",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-rest_api",
+      "skill_id": "rest_api",
+      "skill_name": "REST API (Representational State Transfer)",
+      "title": "Backend roadmap",
+      "url": "https://roadmap.sh/backend",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-node_js",
+      "skill_id": "node_js",
+      "skill_name": "Node.js",
+      "title": "Node.js roadmap",
+      "url": "https://roadmap.sh/nodejs",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-mongodb",
+      "skill_id": "mongodb",
+      "skill_name": "MongoDB",
+      "title": "MongoDB roadmap",
+      "url": "https://roadmap.sh/mongodb",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    },
+    {
+      "resource_id": "roadmap_sh-cybersecurity",
+      "skill_id": "cybersecurity",
+      "skill_name": "Cybersecurity",
+      "title": "Cyber Security roadmap",
+      "url": "https://roadmap.sh/cyber-security",
+      "provider": "roadmap_sh",
+      "type": "roadmap",
+      "free": true,
+      "verified": true
+    }
+  ]
+}

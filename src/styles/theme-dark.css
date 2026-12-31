@@ -1,0 +1,35 @@
+:root[data-theme="dark"] {
+  --page: #070d1c;
+  --paper: #101d3a;
+  --cream: #15244a;
+  --navy: #f1f5fb;
+  --navy-soft: #a9bbd8;
+  --navy-solid: #1b3a6e;
+  --gray: #4a5f8a;
+  --gray-soft: #22345c;
+  --teal-strong: #4cc3b3;
+  --teal-soft: #17413f;
+  --teal-wash: #12302f;
+}
+
+:root[data-theme="dark"] body {
+  background:
+    radial-gradient(circle at 90% 0%, #1d1b44, transparent 45%),
+    radial-gradient(circle at 15% 45%, #0d232d, transparent 40%),
+    #070d1c fixed;
+}
+
+:root[data-theme="dark"] .sidebar {
+  background: #0c1630;
+}
+
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] .notebook {
+  background: linear-gradient(115deg, #10214a, #142f50);
+  border-color: #2a4272;
+}
+
+/* Matched box: same color as Gaps */
+:root:root[data-theme="dark"] .shell__main .notebook {
+  --teal-wash: var(--paper);
+}

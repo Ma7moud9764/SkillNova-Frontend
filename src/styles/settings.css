@@ -1,0 +1,529 @@
+/* ============ Settings page (prefix st-) ============ */
+.st-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+  max-width: 1040px;
+}
+
+.st-layout > * {
+  min-width: 0;
+}
+
+/* ----- Side column: who you are + the section list ----- */
+.st-side {
+  position: sticky;
+  top: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.st-id {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 2px solid var(--navy);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.st-id > div {
+  min-width: 0;
+}
+
+.st-id strong,
+.st-id small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-id small {
+  margin-top: 2px;
+  color: var(--navy-soft);
+  font-weight: 500;
+}
+
+.st-avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--navy-solid);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 18px;
+  box-shadow: 0 0 0 3px var(--teal);
+}
+
+.st-avatar--lg {
+  width: 72px;
+  height: 72px;
+  font-size: 26px;
+}
+
+.st-tabs {
+  display: grid;
+  gap: 6px;
+}
+
+.st-tab {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 11px 14px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: none;
+  color: var(--navy);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    transform 0.15s;
+}
+
+.st-tab:hover {
+  background: var(--teal-wash);
+}
+
+.st-tab.is-active {
+  border-color: var(--navy);
+  background: var(--teal-soft);
+}
+
+.st-tab--danger {
+  color: var(--red);
+}
+
+.st-tab--danger.is-active {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.st-tab:focus-visible,
+.st-theme:focus-visible,
+.st-switch:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+
+/* ----- Panels ----- */
+.st-panel {
+  min-width: 0;
+}
+
+.st-stack {
+  display: grid;
+  gap: 28px;
+}
+
+.st-panel__head {
+  margin-bottom: 18px;
+}
+
+.st-panel__head h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.st-panel__head p {
+  margin-top: 6px;
+  color: var(--navy-soft);
+  font-weight: 500;
+}
+
+.st-profile {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 22px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--gray-soft);
+}
+
+.st-profile > div {
+  min-width: 0;
+}
+
+.st-profile strong {
+  display: block;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+.st-profile .muted {
+  margin: 2px 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.st-form {
+  display: grid;
+  gap: 16px;
+}
+
+.st-form--tight {
+  margin-top: 18px;
+}
+
+.st-readonly input {
+  color: var(--navy-soft);
+  cursor: not-allowed;
+}
+
+.st-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.st-note {
+  margin: 14px 0 16px;
+  font-size: 14px;
+}
+
+/* ----- Rows (Career & data) ----- */
+.st-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--gray-soft);
+}
+
+.st-row > div:first-child {
+  min-width: 0;
+}
+
+.st-row .muted {
+  margin: 4px 0 0;
+}
+
+.st-row__actions {
+  display: flex;
+  gap: 16px;
+  flex: none;
+}
+
+.st-file {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+
+/* ----- Switches (Notifications, Privacy, Reduce motion) ----- */
+.st-switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--gray-soft);
+}
+
+.st-switch-text label {
+  display: block;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.st-switch-text p {
+  margin-top: 3px;
+  color: var(--navy-soft);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.st-switch {
+  position: relative;
+  flex: none;
+  width: 48px;
+  height: 28px;
+  padding: 0;
+  border: 2px solid var(--navy);
+  border-radius: 999px;
+  background: var(--gray-soft);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.st-switch i {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--navy-solid);
+  transition: transform 0.2s;
+}
+
+.st-switch[aria-checked="true"] {
+  background: var(--teal);
+}
+
+.st-switch[aria-checked="true"] i {
+  transform: translateX(20px);
+}
+
+.st-switch:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ----- Theme choices ----- */
+.st-group-label {
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.st-themes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.st-theme {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 2px solid var(--gray);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--navy);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    transform 0.15s;
+}
+
+.st-theme:hover {
+  transform: translateY(-2px);
+  border-color: var(--teal-strong);
+}
+
+.st-theme.is-selected {
+  border-color: var(--teal-strong);
+  box-shadow: 0 0 0 3px var(--teal-soft);
+}
+
+.st-theme small {
+  color: var(--navy-soft);
+  font-weight: 500;
+}
+
+/* Small drawings of each theme (fixed colors on purpose: they show what the
+   theme looks like, whatever theme is on now). */
+.st-theme__preview {
+  display: grid;
+  gap: 6px;
+  height: 64px;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fdf6ee;
+  border: 1px solid #e7e9ee;
+}
+
+.st-theme__preview i {
+  width: 55%;
+  height: 8px;
+  border-radius: 4px;
+  background: #0b2a57;
+}
+
+.st-theme__preview b {
+  height: 8px;
+  border-radius: 4px;
+  background: #5bbfae;
+}
+
+.st-theme__preview b + b {
+  width: 70%;
+  background: #d3eee9;
+}
+
+.st-theme--dark .st-theme__preview {
+  background: #060b18;
+  border-color: #1d2a42;
+}
+
+.st-theme--dark .st-theme__preview i {
+  background: #e6edf8;
+}
+
+.st-theme--dark .st-theme__preview b + b {
+  background: #17413f;
+}
+
+.st-theme--system .st-theme__preview {
+  background: linear-gradient(115deg, #fdf6ee 50%, #060b18 50%);
+  border-color: #b6bcc6;
+}
+
+.st-theme--system .st-theme__preview i {
+  background: linear-gradient(90deg, #0b2a57 50%, #e6edf8 50%);
+}
+
+/* ----- This device ----- */
+.st-device {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid var(--gray-soft);
+  border-radius: 10px;
+}
+
+.st-device > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.st-device .muted {
+  margin: 2px 0 0;
+}
+
+.st-device__dot {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--teal-strong);
+  box-shadow: 0 0 0 4px var(--teal-soft);
+}
+
+.st-empty {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+}
+
+/* ----- Delete account ----- */
+.st-danger .btn {
+  margin-top: 16px;
+}
+
+.st-confirm {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 16px;
+  border: 2px solid var(--red);
+  border-radius: 10px;
+  background: var(--red-soft);
+}
+
+.st-confirm .btn {
+  margin-top: 0;
+}
+
+/* ----- Reduce motion (Settings > Appearance) ----- */
+:root[data-motion="reduced"] *,
+:root[data-motion="reduced"] *::before,
+:root[data-motion="reduced"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* ----- Smaller screens: the section list becomes a row you can scroll ----- */
+@media (max-width: 900px) {
+  .st-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .st-side {
+    position: static;
+  }
+
+  .st-tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+
+  .st-tab {
+    flex: none;
+    width: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 560px) {
+  .st-themes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .st-row,
+  .st-switch-row {
+    align-items: flex-start;
+  }
+
+  .st-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .st-profile {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ----- Panels stay mounted; only the open one shows ----- */
+.st-panels {
+  min-width: 0;
+}
+
+.st-panel[hidden] {
+  display: none;
+}
+
+/* ----- "Saving..." / "All changes saved." line under the switches ----- */
+.st-status {
+  margin-top: 12px;
+  color: var(--navy-soft);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.st-status:empty {
+  margin: 0;
+}
+
+.st-status.is-error {
+  color: var(--red);
+}
+
+.st-confirm .field {
+  margin: 4px 0;
+}
+
+/* Small red outline button (Remove CV) */
+.st-btn-danger {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.st-btn-danger:hover {
+  background: var(--red-soft);
+}

@@ -1,0 +1,571 @@
+{
+  "schema_version": "v1.2",
+  "platform_enum": [
+    "portswigger",
+    "injuredandroid",
+    "allsafe",
+    "exercism",
+    "github",
+    "frontend_mentor",
+    "kaggle",
+    "huggingface",
+    "android_basics",
+    "swift_playgrounds",
+    "nti",
+    "iti",
+    "maharatech",
+    "depi",
+    "freecodecamp",
+    "data_engineering_zoomcamp",
+    "cs50",
+    "microsoft_learn"
+  ],
+  "field_notes": {
+    "free": "true = core learning content free; false = core content paywalled; null = not verified.",
+    "free_status": "free | conditional | partial | unverified",
+    "track_mapping": "assumed = mapping chosen in the review, needs owner approval",
+    "verification.status": "checked | partial | owner_data_not_rechecked | unverified"
+  },
+  "suggested_first_platform_by_track": {
+    "status": "proposal_needs_owner_approval",
+    "frontend_development": {
+      "platform_id": "freecodecamp",
+      "confidence": "medium_high"
+    },
+    "full_stack_development": {
+      "platform_id": "freecodecamp",
+      "confidence": "medium"
+    },
+    "backend_development": {
+      "platform_id": "freecodecamp",
+      "confidence": "low_medium"
+    },
+    "cybersecurity": {
+      "platform_id": "portswigger",
+      "confidence": "medium",
+      "note": "web security specialization only; no single free platform covers the whole track"
+    },
+    "data_science_ml": {
+      "platform_id": "kaggle",
+      "confidence": "low_medium",
+      "note": "borderline on criterion B"
+    },
+    "data_analysis_bi": {
+      "platform_id": "microsoft_learn",
+      "confidence": "low_medium"
+    },
+    "data_engineering": {
+      "platform_id": "data_engineering_zoomcamp",
+      "confidence": "low_medium"
+    },
+    "devops_cloud": {
+      "platform_id": "microsoft_learn",
+      "confidence": "low"
+    },
+    "software_engineering": {
+      "platform_id": "cs50",
+      "confidence": "low_medium"
+    }
+  },
+  "platforms": [
+    {
+      "platform_id": "portswigger",
+      "name": "PortSwigger Web Security Academy",
+      "url": "https://portswigger.net/web-security",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Academy is free. Optional paid: BSCP exam and Burp Suite Professional; a few labs need Burp Collaborator.",
+      "track_ids": ["cybersecurity"],
+      "tracks": ["Cybersecurity"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://portswigger.net/web-security"
+      },
+      "notes": "Covers web application security only, not the whole Cybersecurity track.",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "pass_web_only",
+        "uncovered": "Networking, Linux, SOC/blue team, cloud security; covers web application security only",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "injuredandroid",
+      "name": "InjuredAndroid",
+      "url": "https://github.com/B3nac/InjuredAndroid",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Free and open source; needs your own Android emulator/device and tools.",
+      "track_ids": ["cybersecurity"],
+      "tracks": ["Cybersecurity"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://github.com/B3nac/InjuredAndroid"
+      },
+      "notes": "Open source (Apache 2.0) CTF-style Android app. Third-party tracker shows last push about 4 years ago (maintenance risk).",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "fail",
+        "uncovered": "Single practice app, not a curriculum: no networking, web, SOC, Linux, or theory",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "allsafe",
+      "name": "Allsafe",
+      "url": "https://github.com/t0thkr1s/allsafe",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Free and open source; needs your own Android emulator/device and tools.",
+      "track_ids": ["cybersecurity"],
+      "tracks": ["Cybersecurity"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://github.com/t0thkr1s/allsafe"
+      },
+      "notes": "Open source vulnerable Android app with 15+ challenges (the repo is also listed as allsafe-android; last push Sep 2025 per a third-party tracker).",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "fail",
+        "uncovered": "Single practice app, not a curriculum: no networking, web, SOC, Linux, or theory",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "exercism",
+      "name": "Exercism",
+      "url": "https://exercism.org",
+      "url_verified": false,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "100% free, non-profit.",
+      "track_ids": ["software_engineering", "backend_development"],
+      "tracks": ["Software Engineering", "Backend Development"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://exercism.org/getting-started"
+      },
+      "notes": "Language practice with mentoring, not a full track curriculum.",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "fail",
+        "uncovered": "No full curriculum (databases, tools, system design); it is language practice with mentoring",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "github",
+      "name": "GitHub",
+      "url": "https://github.com",
+      "url_verified": false,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": null,
+      "track_ids": [
+        "backend_development",
+        "cybersecurity",
+        "data_analysis_bi",
+        "data_engineering",
+        "data_science_ml",
+        "devops_cloud",
+        "frontend_development",
+        "full_stack_development",
+        "software_engineering"
+      ],
+      "tracks": [
+        "Backend Development",
+        "Cybersecurity",
+        "Data Analysis & Business Intelligence",
+        "Data Engineering",
+        "Data Science & Machine Learning",
+        "DevOps & Cloud",
+        "Frontend Development",
+        "Full Stack Development",
+        "Software Engineering"
+      ],
+      "track_mapping": "assumed",
+      "profile_url_template": "https://github.com/{username}",
+      "verification": {
+        "status": "owner_data_not_rechecked",
+        "checked_on": "2026-11-04",
+        "source_url": null
+      },
+      "notes": "Portfolio and evidence source, not a learning curriculum.",
+      "review": null
+    },
+    {
+      "platform_id": "frontend_mentor",
+      "name": "Frontend Mentor",
+      "url": "https://www.frontendmentor.io",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Free and Free+ challenges are free with an account. Premium challenges, Figma files for free challenges and unlimited AI reviews need Pro (paid).",
+      "track_ids": ["frontend_development", "full_stack_development"],
+      "tracks": ["Frontend Development", "Full Stack Development"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://www.frontendmentor.io/guides/free-vs-premium-challenges"
+      },
+      "notes": "Good practice/portfolio platform, not a standalone curriculum.",
+      "review": {
+        "criterion_a": "pass_with_paid_extras",
+        "criterion_b": "fail",
+        "uncovered": "Practice-by-building only: no structured teaching of HTML/CSS/JavaScript, tooling, backend, testing",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "kaggle",
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com",
+      "url_verified": false,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Kaggle Learn is free, certificates are free. Source is third-party; official page not fetched.",
+      "track_ids": ["data_science_ml", "data_analysis_bi", "data_engineering"],
+      "tracks": [
+        "Data Science & Machine Learning",
+        "Data Analysis & Business Intelligence",
+        "Data Engineering"
+      ],
+      "track_mapping": "assumed",
+      "profile_url_template": "https://www.kaggle.com/{username}",
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://www.kdnuggets.com/7-free-kaggle-micro-courses-for-data-science-beginners"
+      },
+      "notes": "Good first platform for Data Science & ML but borderline alone (about 60-70% by estimate).",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "borderline",
+        "uncovered": "Math/statistics depth, deployment and MLOps, BI tools (Power BI/Tableau/Excel), data engineering; micro-courses are short",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "huggingface",
+      "name": "Hugging Face",
+      "url": "https://huggingface.co",
+      "url_verified": false,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Learn hub courses are free; certificates are free for some courses (Agents, smol, Deep RL).",
+      "track_ids": ["data_science_ml"],
+      "tracks": ["Data Science & Machine Learning"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://huggingface.co/agents-course"
+      },
+      "notes": "Strong for LLM/agents only. Not a full Data Science & ML path.",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "fail",
+        "uncovered": "Core ML fundamentals, classical ML, data analysis; courses focus on LLMs and agents and assume Python knowledge",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "android_basics",
+      "name": "Android Basics",
+      "url": "https://developer.android.com/courses/android-basics-compose/course",
+      "url_verified": false,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Official Google course, free and self-paced.",
+      "track_ids": ["software_engineering"],
+      "tracks": ["Software Engineering"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://android-developers.googleblog.com/2022/05/new-android-basics-with-compose-course.html"
+      },
+      "notes": "The announcement and completion news are from 2022-2023; whether the course is still current in 2026 was not verified. The course URL itself was not fetched (url_verified false). No mobile track exists, so it is mapped to software_engineering (assumption).",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "borderline_android_only",
+        "uncovered": "Testing, app architecture, Git, publishing, backend integration depth; no iOS. Not a software engineering track on its own",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "swift_playgrounds",
+      "name": "Swift Playgrounds",
+      "url": "https://apps.apple.com/app/swift-playground/id1496833156",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Free app by Apple. Needs an iPad or Mac (device cost not counted).",
+      "track_ids": ["software_engineering"],
+      "tracks": ["Software Engineering"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://apps.apple.com/app/swift-playground/id1496833156"
+      },
+      "notes": "App updated March 2026 (version 4.7) per the App Store listing; user reviews mention crashes and iOS 26 issues. No mobile track exists, so mapped to software_engineering (assumption).",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "fail",
+        "uncovered": "Intro to Swift and SwiftUI only; no backend, data, testing, or career-level topics; iOS/Apple ecosystem only",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "nti",
+      "name": "National Telecommunication Institute (NTI)",
+      "url": "https://www.nti.sci.eg",
+      "url_verified": true,
+      "free": true,
+      "free_status": "conditional",
+      "free_conditions": "Free programs for Egyptian students/graduates during registration windows; limited seats; international exam fees not free for everyone (vouchers for top performers).",
+      "track_ids": ["cybersecurity", "data_science_ml"],
+      "tracks": ["Cybersecurity", "Data Science & Machine Learning"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://itida.gov.eg/English/PressReleases/Pages/ITIDA-Launches-Summer-Training-Program-2026.aspx"
+      },
+      "notes": null,
+      "review": {
+        "criterion_a": "conditional",
+        "criterion_b": "fail_or_uncertain",
+        "uncovered": "Short programs (example: 80 hours); exam fees not free for everyone",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "iti",
+      "name": "Information Technology Institute (ITI)",
+      "url": "https://www.iti.gov.eg",
+      "url_verified": false,
+      "free": true,
+      "free_status": "conditional",
+      "free_conditions": "Scholarship programs for selected Egyptian graduates/students after written exams; not open enrollment.",
+      "track_ids": [
+        "software_engineering",
+        "full_stack_development",
+        "data_analysis_bi"
+      ],
+      "tracks": [
+        "Software Engineering",
+        "Full Stack Development",
+        "Data Analysis & Business Intelligence"
+      ],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://bibalex.org/HE_Funding/Donors/Details.aspx?ID=59"
+      },
+      "notes": "URL scheme https is an assumption; source lists http.",
+      "review": {
+        "criterion_a": "conditional",
+        "criterion_b": "uncertain",
+        "uncovered": "Selective program, not open enrollment",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "maharatech",
+      "name": "MaharaTech",
+      "url": "https://maharatech.gov.eg",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Courses are free. The Cybersecurity Academy is restricted to computer/communication engineering undergraduates.",
+      "track_ids": ["software_engineering", "cybersecurity", "devops_cloud"],
+      "tracks": ["Software Engineering", "Cybersecurity", "DevOps & Cloud"],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://maharatech.gov.eg/mod/page/view.php?id=14058"
+      },
+      "notes": null,
+      "review": {
+        "criterion_a": "pass_conditional",
+        "criterion_b": "uncertain",
+        "uncovered": "Track coverage not measured; some academies restricted by eligibility",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "depi",
+      "name": "Digital Egypt Pioneers Initiative (DEPI)",
+      "url": "https://depi.gov.eg",
+      "url_verified": true,
+      "free": true,
+      "free_status": "conditional",
+      "free_conditions": "Free for Egyptian youth aged 18 to 32; registration opens in cohorts with limited intake.",
+      "track_ids": [
+        "software_engineering",
+        "data_science_ml",
+        "cybersecurity",
+        "devops_cloud",
+        "data_analysis_bi"
+      ],
+      "tracks": [
+        "Software Engineering",
+        "Data Science & Machine Learning",
+        "Cybersecurity",
+        "DevOps & Cloud",
+        "Data Analysis & Business Intelligence"
+      ],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://egyptinnovate.com/en/news/the-ministry-of-communications-and-information-technology-launches-the-digital-pioneers-initiative"
+      },
+      "notes": null,
+      "review": {
+        "criterion_a": "conditional",
+        "criterion_b": "uncertain",
+        "uncovered": "Cohort-based intake, not self-serve",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "freecodecamp",
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "All curriculum and certifications are free.",
+      "track_ids": [
+        "frontend_development",
+        "full_stack_development",
+        "backend_development",
+        "data_analysis_bi"
+      ],
+      "tracks": [
+        "Frontend Development",
+        "Full Stack Development",
+        "Backend Development",
+        "Data Analysis & Business Intelligence"
+      ],
+      "track_mapping": "assumed",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://www.freecodecamp.org/news/introducing-freecodecamp-checkpoint-certifications/"
+      },
+      "notes": "Full Stack curriculum was in beta at the time of the source.",
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "borderline_to_pass_frontend",
+        "uncovered": "Backend depth, system design, deployment; full stack curriculum was beta in the source",
+        "b_basis": "estimate from sources, not measured against the job data"
+      }
+    },
+    {
+      "platform_id": "data_engineering_zoomcamp",
+      "name": "Data Engineering Zoomcamp (DataTalksClub)",
+      "url": "https://github.com/datatalksclub/data-engineering-zoomcamp",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "All videos, materials and homework are free and open source. The certificate exists only inside a live cohort.",
+      "track_ids": ["data_engineering"],
+      "tracks": ["Data Engineering"],
+      "track_mapping": "owner_approved_suggestion",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://datatalks.club/docs/courses/data-engineering-zoomcamp"
+      },
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "borderline_to_pass",
+        "uncovered": "Not for complete beginners (needs coding and basic SQL); GCP-centered; limited coverage of data modeling theory and orchestration alternatives",
+        "b_basis": "estimate from sources, not measured against the job data"
+      },
+      "notes": "Covers Docker, Terraform, BigQuery, dbt, Spark, Kafka. Uses a GCP free-tier account; whether a payment method is required was not verified."
+    },
+    {
+      "platform_id": "cs50",
+      "name": "Harvard CS50",
+      "url": "https://cs50.harvard.edu",
+      "url_verified": true,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Free including a free certificate of completion via Harvard OpenCourseWare. The edX verified certificate is paid and optional.",
+      "track_ids": ["software_engineering"],
+      "tracks": ["Software Engineering"],
+      "track_mapping": "owner_approved_suggestion",
+      "profile_url_template": null,
+      "verification": {
+        "status": "checked",
+        "checked_on": "2026-11-04",
+        "source_url": "https://www.harvardonline.harvard.edu/node/79"
+      },
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "borderline",
+        "uncovered": "Job-oriented skills: Git workflow, testing, backend frameworks, deployment, system design",
+        "b_basis": "estimate from sources, not measured against the job data"
+      },
+      "notes": "Strong CS fundamentals (C, Python, SQL, web), not a job-ready path alone."
+    },
+    {
+      "platform_id": "microsoft_learn",
+      "name": "Microsoft Learn",
+      "url": "https://learn.microsoft.com",
+      "url_verified": false,
+      "free": true,
+      "free_status": "free",
+      "free_conditions": "Training paths and Learn Sandbox (free Azure access, no credit card) are free. Exams cost about 165 USD (optional).",
+      "track_ids": ["data_analysis_bi", "devops_cloud"],
+      "tracks": ["Data Analysis & Business Intelligence", "DevOps & Cloud"],
+      "track_mapping": "owner_approved_suggestion",
+      "profile_url_template": null,
+      "verification": {
+        "status": "partial",
+        "checked_on": "2026-11-04",
+        "source_url": "https://mscertquiz.com/blog/which-microsoft-certification-is-best-for-data-analyst"
+      },
+      "review": {
+        "criterion_a": "pass",
+        "criterion_b": "borderline",
+        "uncovered": "data_analysis_bi: SQL, Python, statistics. devops_cloud: Linux depth, Kubernetes and Terraform outside Azure, other clouds",
+        "b_basis": "estimate from sources, not measured against the job data"
+      },
+      "notes": "One platform for two tracks: Power BI Data Analyst path (data_analysis_bi) and Azure/Azure DevOps (devops_cloud). Both are borderline on criterion B; the Azure side is Azure-only. Sources are third-party; the official page was not fetched."
+    }
+  ]
+}

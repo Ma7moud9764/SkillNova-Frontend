@@ -1,0 +1,159 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-002",
+  "goal": {
+    "type": "track",
+    "id": "frontend_development",
+    "name": "Frontend Development"
+  },
+  "track_id": "frontend_development",
+  "track": "Frontend Development",
+  "assessment_mode": "cv_and_github",
+  "readiness": "not_ready",
+  "readiness_label": "Not Ready",
+  "warnings": [],
+  "steps": [
+    {
+      "order": 1,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "ui_ux_design",
+      "name": "User Interface & User Experience Design (UI/UX)",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 52.0% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 2,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "web_development",
+      "name": "Web Development",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 41.4% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 3,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "apis",
+      "name": "Application Programming Interfaces (APIs)",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 37.4% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-apis"
+      ],
+      "completed": false
+    },
+    {
+      "order": 4,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "agile",
+      "name": "Agile",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 27.8% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 5,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "rest_api",
+      "name": "REST API (Representational State Transfer)",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 21.2% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-rest_api"
+      ],
+      "completed": false
+    },
+    {
+      "order": 6,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "angular",
+      "name": "Angular",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 37.4% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-angular"
+      ],
+      "completed": false
+    },
+    {
+      "order": 7,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "react",
+      "name": "React",
+      "level": "intermediate",
+      "status": "weak",
+      "reason": "Appears in 58.1% of Frontend Development job postings; found with low confidence (0.5), so it needs strengthening.",
+      "resource_ids": [
+        "roadmap_sh-react"
+      ],
+      "completed": false
+    },
+    {
+      "order": 8,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "ci_cd",
+      "name": "Continuous Integration & Continuous Delivery (CI/CD)",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 18.7% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 9,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "java",
+      "name": "Java",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 18.7% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-java"
+      ],
+      "completed": false
+    },
+    {
+      "order": 10,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "aws",
+      "name": "Amazon Web Services (AWS)",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 18.2% of Frontend Development job postings; not found in your CV and GitHub.",
+      "resource_ids": [
+        "roadmap_sh-aws"
+      ],
+      "completed": false
+    }
+  ]
+}

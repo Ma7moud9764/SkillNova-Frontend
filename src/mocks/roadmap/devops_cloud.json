@@ -1,0 +1,155 @@
+{
+  "schema_version": "v1.1",
+  "student_id": "demo-004",
+  "goal": {
+    "type": "track",
+    "id": "devops_cloud",
+    "name": "DevOps & Cloud"
+  },
+  "track_id": "devops_cloud",
+  "track": "DevOps & Cloud",
+  "assessment_mode": "cv_only",
+  "readiness": "not_ready",
+  "readiness_label": "Not Ready",
+  "warnings": [],
+  "steps": [
+    {
+      "order": 1,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "cloud_computing",
+      "name": "Cloud Computing",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 45.2% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 2,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "networking",
+      "name": "Networking",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 32.2% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 3,
+      "phase": 1,
+      "phase_name": "Foundations",
+      "kind": "track_requirement",
+      "skill_id": "agile",
+      "name": "Agile",
+      "level": "beginner",
+      "status": "missing",
+      "reason": "Appears in 25.7% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 4,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "devops",
+      "name": "DevOps (Development & Operations)",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 62.9% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [
+        "roadmap_sh-devops"
+      ],
+      "completed": false
+    },
+    {
+      "order": 5,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "azure",
+      "name": "Azure",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 45.4% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 6,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "terraform",
+      "name": "Terraform",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 36.5% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [
+        "roadmap_sh-terraform"
+      ],
+      "completed": false
+    },
+    {
+      "order": 7,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "containerization",
+      "name": "Containerization",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 30.3% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 8,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "infrastructure_as_code",
+      "name": "Infrastructure as Code",
+      "level": "intermediate",
+      "status": "missing",
+      "reason": "Appears in 27.9% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [],
+      "completed": false
+    },
+    {
+      "order": 9,
+      "phase": 2,
+      "phase_name": "Core skills",
+      "kind": "track_requirement",
+      "skill_id": "aws",
+      "name": "Amazon Web Services (AWS)",
+      "level": "intermediate",
+      "status": "weak",
+      "reason": "Appears in 49.5% of DevOps & Cloud job postings; found with low confidence (0.55), so it needs strengthening.",
+      "resource_ids": [
+        "roadmap_sh-aws"
+      ],
+      "completed": false
+    },
+    {
+      "order": 10,
+      "phase": 3,
+      "phase_name": "Advanced",
+      "kind": "track_requirement",
+      "skill_id": "kubernetes",
+      "name": "Kubernetes",
+      "level": "advanced",
+      "status": "missing",
+      "reason": "Appears in 39.5% of DevOps & Cloud job postings; not found in your CV.",
+      "resource_ids": [
+        "roadmap_sh-kubernetes"
+      ],
+      "completed": false
+    }
+  ]
+}
